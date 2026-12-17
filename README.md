@@ -412,6 +412,7 @@ A [real-time operating system](https://en.wikipedia.org/wiki/Real-time_operating
 
 - [Awesome Mac](https://github.com/jaywcjlove/awesome-mac)
 - [Awesome macOS Command Line](https://github.com/herrbischoff/awesome-osx-command-line) 
+- [Awesome Windows to Mac](https://github.com/open-lists/awesome-windows-to-mac) - Tools that bring Windows® habits to macOS® for people who switched from a PC.
 - [macOS for UNIX Users](http://images.apple.com/media/us/osx/2012/docs/OSX_for_UNIX_Users_TB_July2011.pdf) - Apple Technical Brief, July 2011.
 - [Mocker](https://github.com/us/mocker) - Docker-compatible container CLI for macOS, built on Apple's Containerization framework. Open source (AGPL-3.0), Swift.
 
